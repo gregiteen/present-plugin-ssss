@@ -18,3 +18,6 @@ AGENTS.md
 
 # OpenWiki run state
 openwiki/.refresh-started.json
+
+# Internal Project Manager records (public-repo firewall: keep local, never track in public repos)
+docs/projects/
