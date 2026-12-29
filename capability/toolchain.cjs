@@ -4,8 +4,24 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const { createHash } = require('node:crypto');
-const { dependencies } = require('../package.json');
 const NAME = '@gregiteen/ssss-cli';
+const FALLBACK_VERSION = '0.18.0';
+let dependencies = { [NAME]: FALLBACK_VERSION };
+try {
+  const pkg = require('../package.json');
+  if (pkg && pkg.dependencies && pkg.dependencies[NAME]) {
+    dependencies = pkg.dependencies;
+  }
+} catch {
+  try {
+    const appPkg = require('../../package.json');
+    if (appPkg && appPkg.dependencies && appPkg.dependencies[NAME]) {
+      dependencies = appPkg.dependencies;
+    }
+  } catch {
+    // Vendored brick without adjacent package.json uses FALLBACK_VERSION
+  }
+}
 
 const digest = value => createHash('sha256').update(value).digest('hex');
 
