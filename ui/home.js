@@ -117,7 +117,7 @@ const page = `
         <form id="scaffold-form">
           <label>New directory <input type="text" name="directory" required autocomplete="off"></label>
           <label>Extension name <input type="text" name="extension" autocomplete="off"></label>
-          <label class="choice"><input type="checkbox" name="with-total-recall"> Include Total Recall wiring</label>
+          <label class="choice"><input type="checkbox" name="with-total-recall"> Include Present wiring</label>
           <button type="button">Create project</button>
         </form>
         <div class="outcome" id="scaffold-outcome" aria-live="polite"></div>
@@ -201,7 +201,7 @@ export class SsssHome extends HTMLElement {
 
   // Runs one operation through the authenticated bridge and returns its parsed verdict.
   async run(operation, args) {
-    if (!this.host?.run) throw new Error('Command bridge unavailable. Open this Home from the Total Recall dashboard.');
+    if (!this.host?.run) throw new Error('Command bridge unavailable. Open this Home from the Present dashboard.');
     let reply;
     try {
       reply = await this.host.run(operation, [...args, '--json']);

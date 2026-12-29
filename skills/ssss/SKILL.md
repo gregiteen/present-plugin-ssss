@@ -1,17 +1,17 @@
 ---
 name: ssss
-description: "Canonical SSSS distribution, scaffolding and validation for Total Recall installations."
+description: "Canonical SSSS distribution, scaffolding and validation for Present installations."
 version: 0.2.11
 repo_scoped: false
 ---
 
 # SSSS
 
-Canonical SSSS distribution, scaffolding and validation for Total Recall installations.
+Canonical SSSS distribution, scaffolding and validation for Present installations.
 
 ## When to Use
 
-Use the `ssss` Total Recall plugin (`total-recall ssss`) instead of ad-hoc scripts or raw commands whenever working on ssss tasks.
+Use the `ssss` Present plugin (`total-recall ssss`) instead of ad-hoc scripts or raw commands whenever working on ssss tasks.
 
 ## Commands
 

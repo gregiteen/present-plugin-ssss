@@ -3,7 +3,7 @@
   "version": "0.2.11",
   "private": true,
   "type": "module",
-  "description": "Canonical SSSS distribution, scaffolding and validation for Total Recall installations.",
+  "description": "Canonical SSSS distribution, scaffolding and validation for Present installations.",
   "files": [
     "assets/",
     "capability/",

@@ -3,9 +3,9 @@ type: ui-chunk:chunk
 plugin: ssss
 id: scaffold
 title: New SSSS project
-description: Creates a complete canonical SSSS project in a new or empty directory inside the workspace, optionally with an extension and Total Recall wiring.
+description: Creates a complete canonical SSSS project in a new or empty directory inside the workspace, optionally with an extension and Present wiring.
 timestamp: '2026-11-08T08:12:00Z'
-intents: ["scaffold an ssss project", "create a new ssss app", "start a project with total recall wiring", "new project with extension registry"]
+intents: ["scaffold an ssss project", "create a new ssss app", "start a project with present wiring", "new project with extension registry"]
 surfaces: [page]
 operations: [scaffold]
 data: ["scaffold:/ok", "scaffold:/directory", "scaffold:/files", "scaffold:/version", "scaffold:/error", "scaffold:/checkedAt"]

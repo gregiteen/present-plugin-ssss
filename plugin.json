@@ -3,7 +3,7 @@
   "id": "ssss",
   "name": "SSSS",
   "version": "0.2.11",
-  "description": "Canonical SSSS distribution, scaffolding and validation for Total Recall installations.",
+  "description": "Canonical SSSS distribution, scaffolding and validation for Present installations.",
   "license": "MIT",
   "use_cases": [
     "software-development",
@@ -134,7 +134,7 @@
           {
             "name": "withTotalRecall",
             "flag": "--with-total-recall",
-            "label": "Include Total Recall wiring",
+            "label": "Include Present wiring",
             "type": "boolean"
           }
         ]
@@ -209,7 +209,7 @@
     {
       "id": "ssss",
       "path": "./skills/ssss/SKILL.md",
-      "description": "Canonical SSSS distribution, scaffolding and validation for Total Recall installations."
+      "description": "Canonical SSSS distribution, scaffolding and validation for Present installations."
     }
   ]
 }
