@@ -1,7 +1,7 @@
 ---
 name: ssss
 description: "Canonical SSSS distribution, scaffolding and validation for Present installations."
-version: 0.2.11
+version: 0.2.13
 repo_scoped: false
 ---
 
