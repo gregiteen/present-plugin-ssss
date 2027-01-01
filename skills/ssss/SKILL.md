@@ -9,9 +9,12 @@ repo_scoped: false
 
 Canonical SSSS distribution, scaffolding and validation for Present installations.
 
-## When to Use
+## When to Use & Protocol Boundary
 
-Use the `ssss` Present plugin (`total-recall ssss`) instead of ad-hoc scripts or raw commands whenever working on ssss tasks.
+Use the `ssss` Present plugin (`present ssss`) instead of ad-hoc scripts or raw commands whenever working on SSSS tasks.
+
+- **Canonical scaffolding first:** When scaffolding a repository with SSSS and Present, run `present ssss scaffold` (or `npx ssss new <dir> --with-total-recall` from `@gregiteen/ssss-cli`), then `present init --project` and `present connect`; never hand-roll `package.json`, vault directories, or baseline tests beforehand.
+- **Spec vs. IDE wiring boundary:** SSSS owns the portable specification and `@gregiteen/ssss-cli` provides validation, bundles, and scaffolding. Present Core (`init` and `connect`) connects IDEs (Claude Code, Codex, Gemini, Antigravity) and compiles rules into instruction surfaces—fix IDE wiring in Present Core, never in SSSS.
 
 ## Commands
 
