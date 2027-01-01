@@ -49,6 +49,20 @@
               "global"
             ]
           }
+        ],
+        "when_to_use": "Inspect the installed engine, skill and full scaffold.",
+        "returns": {
+          "ok": "boolean",
+          "status": "ssss readiness and capability state",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present ssss status --json"
+        ],
+        "next_commands": [
+          "present ssss validate --json",
+          "present ssss registry --json"
         ]
       },
       {
@@ -68,6 +82,19 @@
               "global"
             ]
           }
+        ],
+        "when_to_use": "Restore missing or previously repinned managed SSSS installation files.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for ssss repair",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present ssss repair --json"
+        ],
+        "next_commands": [
+          "present ssss status --json"
         ]
       },
       {
@@ -89,6 +116,19 @@
             "label": "Extension registry path",
             "type": "string"
           }
+        ],
+        "when_to_use": "Validate a document against the effective SSSS registry.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for ssss validate",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present ssss validate --file <file> --json"
+        ],
+        "next_commands": [
+          "present ssss status --json"
         ]
       },
       {
@@ -110,6 +150,19 @@
             "label": "Extension registry path",
             "type": "string"
           }
+        ],
+        "when_to_use": "Verify the effective registry against a lock file.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for ssss registry",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present ssss registry --lock <lock> --json"
+        ],
+        "next_commands": [
+          "present ssss status --json"
         ]
       },
       {
@@ -137,13 +190,39 @@
             "label": "Include Present wiring",
             "type": "boolean"
           }
+        ],
+        "when_to_use": "Create a complete canonical SSSS project.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for ssss scaffold",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": true,
+        "examples": [
+          "present ssss scaffold --directory <directory> --json"
+        ],
+        "next_commands": [
+          "present ssss status --json"
         ]
       },
       {
         "name": "conformance",
         "description": "Run the canonical reference engine conformance suite",
         "effect": "read",
-        "output": "json"
+        "output": "json",
+        "when_to_use": "Run the canonical reference engine conformance suite.",
+        "returns": {
+          "ok": "boolean",
+          "result": "json payload for ssss conformance",
+          "meta": "owner, effect, duration_ms, warnings, and next_commands"
+        },
+        "mutates_ssss": false,
+        "examples": [
+          "present ssss conformance --json"
+        ],
+        "next_commands": [
+          "present ssss status --json"
+        ]
       }
     ]
   },
